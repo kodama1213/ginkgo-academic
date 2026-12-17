@@ -1,0 +1,17 @@
+{
+  "pages": [
+    {
+      "id": "inicio",
+      "root": "src/inicio",
+      "template": "src/inicio/pagina.html",
+      "output": "index.html"
+    },
+    {
+      "id": "tcm",
+      "root": "src/cursos/tcm",
+      "template": "src/templates/curso.html",
+      "output": "cursos/tcm/index.html",
+      "catalog": "datos/documentos.json"
+    }
+  ]
+}

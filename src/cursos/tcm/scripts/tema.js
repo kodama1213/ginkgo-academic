@@ -1,0 +1,2 @@
+
+const theme=document.querySelector('#theme');function themeLabel(){theme.textContent=document.body.classList.contains('dark')?'☀ Modo claro':'◐ Modo oscuro'}try{document.body.classList.toggle('dark',localStorage.getItem('ginkgo-theme')==='dark')}catch(e){}themeLabel();theme.addEventListener('click',()=>{document.body.classList.toggle('dark');try{localStorage.setItem('ginkgo-theme',document.body.classList.contains('dark')?'dark':'light')}catch(e){}themeLabel()});

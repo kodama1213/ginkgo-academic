@@ -2,7 +2,28 @@
 
 Portal de estudio en español. GitHub Pages aloja el material didáctico público; los archivos de origen se conservan en su ubicación privada.
 
-## Estructura
+## Arquitectura modular (etapa 3)
+
+Las páginas de producción se generan desde archivos fuente organizados. No es necesario instalar dependencias ni configurar un servidor. GitHub Pages continúa sirviendo los mismos HTML estáticos.
+
+- `src/paginas.json`: registro de páginas y sus rutas de publicación.
+- `src/inicio/`: secciones, estilos y scripts del portal principal.
+- `src/templates/curso.html`: estructura común para los cursos.
+- `src/templates/unit-viewer.html` y `document-card.html`: componentes reutilizables para los PDF originales.
+- `src/cursos/tcm/`: unidades, lecciones individuales, secciones, estilos y scripts separados.
+- `src/cursos/tcm/datos/documentos.json`: catálogo único de documentos y orden de PDF por unidad. Desde este catálogo se generan los visores y las fichas de biblioteca; conserva únicamente referencias a Drive, no archivos de libros ni copias.
+- `scripts/build.py`: generador local, con Python 3.9 o posterior, sin librerías externas.
+
+### Edición y comprobación
+
+1. Editar los archivos fuente en `src/` (no el HTML publicado directamente).
+2. Ejecutar `python scripts/build.py` desde la raíz para regenerar las páginas; `python scripts/build.py --page tcm` genera solo TCM.
+3. Ejecutar `python scripts/build.py --check` para verificar que las páginas coinciden exactamente con sus fuentes, y `python scripts/test_build.py` para probar la generación y el catálogo.
+4. Revisar cambios en Git antes de publicar el código fuente y los archivos generados en el mismo commit.
+
+Para agregar un curso, consultar [`src/templates/GUIA.md`](src/templates/GUIA.md). No se ha activado la sincronización automática ni cambiado el origen de publicación.
+
+## Estructura publicada
 
 - `index.html`: inicio y catálogo de cursos.
 - `cursos/tcm/index.html`: curso piloto AL4044, edición 2026-II. Contiene 5 unidades oficiales, 10 lecciones originales, prácticas orientativas y 7 calculadoras.
@@ -21,5 +42,7 @@ Portal de estudio en español. GitHub Pages aloja el material didáctico públic
 El repositorio es público. No incluir credenciales, identificadores de acceso privado, datos de estudiantes, notas individuales, archivos de Moodle ni documentos de terceros sin permiso de publicación. El progreso se almacena en el navegador; no se sincroniza entre dispositivos. Actualmente las actualizaciones son realizadas a petición del usuario y no existe sincronización automática con Moodle o Drive.
 
 ## Historial
+
+- Etapa 3: separación de archivos fuente y generación estática, preservando el HTML publicado.
 
 - 2026-II: primera edición de TCM con teoría, prácticas orientativas y cálculos de ejemplo.

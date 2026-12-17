@@ -1,0 +1,272 @@
+{
+  "documents": [
+    {
+      "id": "10RaQ1JLVn4wnJFQ8-r-kbGshi9LWxe8X",
+      "group": "Teoría",
+      "topic": "introduccion",
+      "topic_label": "Métodos estadísticos en ingeniería",
+      "title": "Introducción a métodos estadísticos (2023)",
+      "type": "PDF"
+    },
+    {
+      "id": "1qOvdzFMTX88taA44f_cIpBV6plgYuzsD",
+      "group": "Teoría",
+      "topic": "proceso",
+      "topic_label": "El proceso ingenieril",
+      "title": "El proceso ingenieril (2023)",
+      "type": "PDF"
+    },
+    {
+      "id": "1gedLLjTxMV8zOb9-Eo12vNu8mKYa4Nlk",
+      "group": "Práctica",
+      "topic": "proceso",
+      "topic_label": "El proceso ingenieril",
+      "title": "Seminario 1 · El proceso ingenieril (2023)",
+      "type": "PDF"
+    },
+    {
+      "id": "1OSe7N3BaFMYdJo_gBOa_Kt6mbd4pfLP4",
+      "group": "Teoría",
+      "topic": "variables",
+      "topic_label": "Variables y escalas de medición",
+      "title": "Experimentación y análisis de varianza (2023)",
+      "type": "PDF"
+    },
+    {
+      "id": "1EtRzFfD2K3Q5vyGIL-ssgJiukRUR-6T_",
+      "group": "Teoría",
+      "topic": "anova",
+      "topic_label": "Análisis de varianza (ANOVA)",
+      "title": "Análisis de varianza · teoría y ejemplos (2023)",
+      "type": "PDF"
+    },
+    {
+      "id": "1dKj4_FT28HSnz73LkugU6TF-li3fSEZP",
+      "group": "Teoría",
+      "topic": "anova",
+      "topic_label": "Análisis de varianza (ANOVA)",
+      "title": "ANOVA en Statgraphics 19 (2023)",
+      "type": "PDF"
+    },
+    {
+      "id": "11OjXJpziw1lKhcwZpBXJ_mZDmLOOqPfP",
+      "group": "Teoría",
+      "topic": "supuestos",
+      "topic_label": "Supuestos y comparaciones múltiples",
+      "title": "Variables, escalas, métodos paramétricos y supuestos (2024)",
+      "type": "PDF"
+    },
+    {
+      "id": "1B2skoRDydsDKrzvdcb9U7raOsUk4CLG6",
+      "group": "Práctica",
+      "topic": "variables",
+      "topic_label": "Variables y escalas de medición",
+      "title": "Seminario 2 · Experimentación (2023)",
+      "type": "PDF"
+    },
+    {
+      "id": "1-ft53npeA3W0IkVK3q5zq3owi_eoYb_p",
+      "group": "Práctica",
+      "topic": "variables",
+      "topic_label": "Variables y escalas de medición",
+      "title": "Seminario 3 · Variables y escalas (2024)",
+      "type": "PDF"
+    },
+    {
+      "id": "1KZrScYXrvfRXXgvy8jYViU8ud79E9c67",
+      "group": "Práctica",
+      "topic": "anova",
+      "topic_label": "Análisis de varianza (ANOVA)",
+      "title": "Seminario 3 · ANOVA unifactorial (2023)",
+      "type": "PDF"
+    },
+    {
+      "id": "1DTxwJuUTOhvHIIXe4nRj_t8zqQ25tVzI",
+      "group": "Práctica",
+      "topic": "supuestos",
+      "topic_label": "Supuestos y comparaciones múltiples",
+      "title": "Seminario 4 · Normalidad y homocedasticidad (2024)",
+      "type": "PDF"
+    },
+    {
+      "id": "1mQ_e9OYB0vV7qabMOkZvDKZN_mt77G2-",
+      "group": "Teoría",
+      "topic": "dca",
+      "topic_label": "Diseño completamente al azar (DCA)",
+      "title": "Diseños de un factor · DCA (2024)",
+      "type": "PDF"
+    },
+    {
+      "id": "1rAD3F2OFJkeHgmQjvyCfnnNBbD3B8yer",
+      "group": "Teoría",
+      "topic": "dbca",
+      "topic_label": "Diseño de bloques completo al azar (DBCA)",
+      "title": "Diseños de un factor · DBCA (2023)",
+      "type": "PDF"
+    },
+    {
+      "id": "1CKzqo3wN9VwFsvuF-Cc9VnW4TwRaVTDy",
+      "group": "Práctica",
+      "topic": "dca",
+      "topic_label": "Diseño completamente al azar (DCA)",
+      "title": "Seminario 4 · DCA unifactorial (2023)",
+      "type": "PDF"
+    },
+    {
+      "id": "1AcRNPZ5KwMorZBMhgwC73RTg1sXQJ0yd",
+      "group": "Práctica",
+      "topic": "dbca",
+      "topic_label": "Diseño de bloques completo al azar (DBCA)",
+      "title": "Seminario 5 · DBCA unifactorial (2023)",
+      "type": "PDF"
+    },
+    {
+      "id": "1tpPQR07YHPFaUCdq50qfWQ23lTUkbmK2",
+      "group": "Teoría",
+      "topic": "factorial",
+      "topic_label": "Arreglos factoriales de dos y más factores",
+      "title": "Diseños experimentales multifactoriales (2023)",
+      "type": "PDF"
+    },
+    {
+      "id": "1d0FZ2fXCx8VSJOLcrRObJuic7gN0JsJR",
+      "group": "Práctica",
+      "topic": "factorial",
+      "topic_label": "Arreglos factoriales de dos y más factores",
+      "title": "Seminario 8 · Factorial multinivel (2023)",
+      "type": "PDF"
+    },
+    {
+      "id": "1F4n-pouxA53MAf2iRUJ6tQYZ8vCECXYX",
+      "group": "Práctica",
+      "topic": "factorial",
+      "topic_label": "Arreglos factoriales de dos y más factores",
+      "title": "Seminario 9 · DBCA factorial (2023)",
+      "type": "PDF"
+    },
+    {
+      "id": "1de_i7BS_rmiXYgxjKG1UOBEf0pzMXz_Z",
+      "group": "Práctica",
+      "topic": "factorial",
+      "topic_label": "Arreglos factoriales de dos y más factores",
+      "title": "Seminario 10 · Factoriales 2³, 2⁴ y 2⁵ (2023)",
+      "type": "PDF"
+    },
+    {
+      "id": "13WcC2WL2PU2mNBn7TVX0_6loIk9Agz0z",
+      "group": "Práctica",
+      "topic": "pearson",
+      "topic_label": "Correlación de Pearson",
+      "title": "Seminario 11 · Correlación (2023)",
+      "type": "PDF"
+    },
+    {
+      "id": "1QWvXf0TSmwC_JGMKedzzAXFFZF0OApZG",
+      "group": "Práctica",
+      "topic": "regresion",
+      "topic_label": "Regresión lineal simple y múltiple",
+      "title": "Seminario 12 · Regresión lineal y no lineal (2023)",
+      "type": "PDF"
+    },
+    {
+      "id": "10HGlmhfvH5SWlGf_DSBOch_nF0kj87Zz",
+      "group": "Práctica",
+      "topic": "no-lineal",
+      "topic_label": "Regresión no lineal y transformaciones",
+      "title": "Seminario 12 · Modelos no lineales (2024)",
+      "type": "PDF"
+    },
+    {
+      "id": "1R6pnkuFpgB3SJ1rTJmMeM1DG-SUxd31g",
+      "group": "Práctica",
+      "topic": "kruskal",
+      "topic_label": "Prueba de Kruskal–Wallis",
+      "title": "Seminario 13 · Kruskal–Wallis (2024)",
+      "type": "PDF"
+    },
+    {
+      "id": "1bWDJYgDQYqfJP3xv5iGek98HRTy_0ON2",
+      "group": "Práctica",
+      "topic": "friedman",
+      "topic_label": "Prueba de Friedman",
+      "title": "Seminario 14 · Friedman (2024)",
+      "type": "PDF"
+    },
+    {
+      "id": "19CiREDrRpOGsMno8TnO7fxyak4gR3Tp5",
+      "group": "Práctica",
+      "topic": "friedman",
+      "topic_label": "Prueba de Friedman",
+      "title": "Friedman · Ejercicio 17 (2024)",
+      "type": "PDF"
+    },
+    {
+      "id": "1F8RmohQkONRy5qnKwOz1ggPsrkL6s-5V",
+      "group": "Práctica",
+      "topic": "friedman",
+      "topic_label": "Prueba de Friedman",
+      "title": "Friedman · Ejercicio 18 (2024)",
+      "type": "PDF"
+    },
+    {
+      "id": "1oXhnI0vDn3TyIpyMT3rCT1A7ag0AixKG",
+      "group": "Teoría",
+      "topic": "general",
+      "topic_label": "Documentos generales",
+      "title": "Sílabo AL4046 · 2024-I",
+      "type": "PDF"
+    },
+    {
+      "id": "1VsTV6CSzi1BbEzjLwJOK4SOy_9saOyXJ",
+      "group": "Teoría",
+      "topic": "general",
+      "topic_label": "Documentos generales",
+      "title": "Cronograma de teoría · 2025-I",
+      "type": "PDF"
+    }
+  ],
+  "unit_order": {
+    "1": [
+      "10RaQ1JLVn4wnJFQ8-r-kbGshi9LWxe8X"
+    ],
+    "2": [
+      "1qOvdzFMTX88taA44f_cIpBV6plgYuzsD",
+      "1gedLLjTxMV8zOb9-Eo12vNu8mKYa4Nlk"
+    ],
+    "3": [
+      "1OSe7N3BaFMYdJo_gBOa_Kt6mbd4pfLP4",
+      "1EtRzFfD2K3Q5vyGIL-ssgJiukRUR-6T_",
+      "1dKj4_FT28HSnz73LkugU6TF-li3fSEZP",
+      "11OjXJpziw1lKhcwZpBXJ_mZDmLOOqPfP",
+      "1B2skoRDydsDKrzvdcb9U7raOsUk4CLG6",
+      "1-ft53npeA3W0IkVK3q5zq3owi_eoYb_p",
+      "1KZrScYXrvfRXXgvy8jYViU8ud79E9c67",
+      "1DTxwJuUTOhvHIIXe4nRj_t8zqQ25tVzI"
+    ],
+    "4": [
+      "1mQ_e9OYB0vV7qabMOkZvDKZN_mt77G2-",
+      "1rAD3F2OFJkeHgmQjvyCfnnNBbD3B8yer",
+      "1CKzqo3wN9VwFsvuF-Cc9VnW4TwRaVTDy",
+      "1AcRNPZ5KwMorZBMhgwC73RTg1sXQJ0yd"
+    ],
+    "5": [
+      "1tpPQR07YHPFaUCdq50qfWQ23lTUkbmK2",
+      "1d0FZ2fXCx8VSJOLcrRObJuic7gN0JsJR",
+      "1F4n-pouxA53MAf2iRUJ6tQYZ8vCECXYX",
+      "1de_i7BS_rmiXYgxjKG1UOBEf0pzMXz_Z"
+    ],
+    "6": [
+      "13WcC2WL2PU2mNBn7TVX0_6loIk9Agz0z"
+    ],
+    "7": [
+      "1QWvXf0TSmwC_JGMKedzzAXFFZF0OApZG",
+      "10HGlmhfvH5SWlGf_DSBOch_nF0kj87Zz"
+    ],
+    "8": [
+      "1R6pnkuFpgB3SJ1rTJmMeM1DG-SUxd31g",
+      "1bWDJYgDQYqfJP3xv5iGek98HRTy_0ON2",
+      "19CiREDrRpOGsMno8TnO7fxyak4gR3Tp5",
+      "1F8RmohQkONRy5qnKwOz1ggPsrkL6s-5V"
+    ]
+  }
+}

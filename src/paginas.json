@@ -12,6 +12,13 @@
       "template": "src/templates/curso.html",
       "output": "cursos/tcm/index.html",
       "catalog": "datos/documentos.json"
+    },
+    {
+      "id": "metodos-estadisticos",
+      "root": "src/cursos/metodos-estadisticos",
+      "template": "src/templates/curso.html",
+      "output": "cursos/metodos-estadisticos/index.html",
+      "catalog": "datos/documentos.json"
     }
   ]
 }

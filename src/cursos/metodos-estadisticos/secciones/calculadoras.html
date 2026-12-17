@@ -1,0 +1,20 @@
+<section id="calculadoras"><div class="sectionhead"><h2>Calculadoras estadísticas</h2><p>Los datos iniciales son ejemplos ficticios. Introduce tus mediciones propias usando punto decimal; separa observaciones con espacios y filas con saltos de línea. Los resultados no sustituyen revisar supuestos, diseño y calidad de datos.</p></div><div class="grid stats-calcs"><article class="calc"><h3>Estadística descriptiva</h3><p>Introduce una serie numérica separada por espacios.</p><form class="stats-form" data-stat="descriptive"><label for="stat-descriptive">Valores</label><textarea id="stat-descriptive" rows="3" required>10 12 14 16 18</textarea><button type="submit" class="primary">Calcular</button><output aria-live="polite"></output></form></article><article class="calc"><h3>ANOVA · DCA de un factor</h3><p>Una fila por tratamiento; observaciones separadas por espacios. Admite tamaños diferentes.</p><form class="stats-form" data-stat="oneWay"><label for="stat-oneWay">Grupos</label><textarea id="stat-oneWay" rows="3" required>10 11 12
+14 15 16
+18 19 20</textarea><button type="submit" class="primary">Calcular</button><output aria-live="polite"></output></form></article><article class="calc"><h3>ANOVA · DBCA</h3><p>Una fila por bloque, una columna por tratamiento; una observación en cada celda.</p><form class="stats-form" data-stat="block"><label for="stat-block">Matriz de bloques</label><textarea id="stat-block" rows="3" required>10 12 14
+11 14 15
+9 12 13</textarea><button type="submit" class="primary">Calcular</button><output aria-live="polite"></output></form></article><article class="calc"><h3>ANOVA factorial · DCA de dos factores</h3><p>Cada fila contiene A B Y. Usa niveles numéricos, todas las combinaciones y el mismo número de repeticiones.</p><form class="stats-form" data-stat="factorial"><label for="stat-factorial">A B Y</label><textarea id="stat-factorial" rows="8" required>1 1 10
+1 1 12
+1 2 13
+1 2 15
+2 1 14
+2 1 16
+2 2 20
+2 2 22</textarea><button type="submit" class="primary">Calcular</button><output aria-live="polite"></output></form></article><article class="calc"><h3>Pearson y regresión lineal</h3><p>Cada fila contiene un par X Y de la misma unidad experimental.</p><form class="stats-form" data-stat="regression"><label for="stat-regression">X Y</label><textarea id="stat-regression" rows="4" required>1 2
+2 4
+3 5
+4 8</textarea><button type="submit" class="primary">Calcular</button><output aria-live="polite"></output></form></article><article class="calc"><h3>Kruskal–Wallis</h3><p>Una fila por grupo independiente. Calcula rangos con corrección de empates.</p><form class="stats-form" data-stat="kruskal"><label for="stat-kruskal">Grupos</label><textarea id="stat-kruskal" rows="3" required>1 2 3
+4 5 6
+7 8 9</textarea><button type="submit" class="primary">Calcular</button><output aria-live="polite"></output></form></article><article class="calc"><h3>Friedman</h3><p>Una fila por juez o bloque; columnas de tratamientos relacionados.</p><form class="stats-form" data-stat="friedman"><label for="stat-friedman">Bloques</label><textarea id="stat-friedman" rows="4" required>1 2 3
+2 3 4
+1 3 4
+4 5 6</textarea><button type="submit" class="primary">Calcular</button><output aria-live="polite"></output></form></article><article class="calc"><h3>Evaluación de superficie de respuesta</h3><p>Introduce b0, b1, b2, b11, b22, b12 y luego x1, x2, separados por espacios.</p><form class="stats-form" data-stat="surface"><label for="stat-surface">Coeficientes y punto</label><textarea id="stat-surface" rows="3" required>30 4 2 -2 -1 0 0 0</textarea><button type="submit" class="primary">Calcular</button><output aria-live="polite"></output></form></article></div></section>

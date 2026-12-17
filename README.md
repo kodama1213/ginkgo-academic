@@ -25,6 +25,8 @@ Para agregar un curso, consultar [`src/templates/GUIA.md`](src/templates/GUIA.md
 
 ## Estructura publicada
 
+- `cursos/metodos-estadisticos/index.html`: AL4046, edición de estudio basada en el sílabo 2024-I y materiales archivados en la carpeta 2025-I. 8 capítulos, 15 lecciones, 28 PDF de clase y 8 herramientas estadísticas. Fuentes en `src/cursos/metodos-estadisticos/`; se excluyen libros, artículos completos y archivos de procedencia o privacidad no verificada.
+
 - `index.html`: inicio y catálogo de cursos.
 - `cursos/tcm/index.html`: curso piloto AL4044, edición 2026-II. Contiene 5 unidades oficiales, 10 lecciones originales, prácticas orientativas y 7 calculadoras.
 - Nuevos cursos: `cursos/<identificador>/index.html`. Mantener enlaces relativos para GitHub Pages y usar la interfaz y navegación del curso piloto como referencia.
@@ -46,3 +48,5 @@ El repositorio es público. No incluir credenciales, identificadores de acceso p
 - Etapa 3: separación de archivos fuente y generación estática, preservando el HTML publicado.
 
 - 2026-II: primera edición de TCM con teoría, prácticas orientativas y cálculos de ejemplo.
+
+Para comprobar las funciones de Métodos Estadísticos con Node.js (opcional): `node scripts/test_metodos_estadisticos.js`.
